@@ -1,0 +1,199 @@
+body {
+  font-family: 'Lora', serif;  /* cuerpo del texto */
+  background-color: #f8f5f0;
+  margin: 0;
+  padding: 0;
+  color: #3e2723;
+}
+
+header h1, h2, h3 {
+  font-family: 'Playfair Display', serif; /* títulos */
+}
+
+/* --- CABECERA --- */
+header {
+  background-image: url('images/coffee.jpg');
+  background-size: cover;
+  background-position: center;
+  color: whitesmoke;
+  text-align: center;
+  padding: 100px 0;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1.2em;
+  font-style: italic;
+}
+
+/* Diferencia visual para menu.html */
+body.menu-page header {
+  background-color: #8c5c3a; /* marrón más claro para el menú */
+}
+
+/* --------------------------
+   NAVEGACIÓN
+--------------------------- */
+nav {
+  background-color: #4b2e1f;
+  text-align: center;
+  padding: 10px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #d9a066;
+}
+
+/* --------------------------
+   SECCIONES
+--------------------------- */
+section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #4b2e1f;
+  border-bottom: 2px solid #d9a066;
+  padding-bottom: 5px;
+}
+
+h3 {
+  color: #7b4b2a;
+  margin-top: 20px;
+}
+
+/* --------------------------
+   LISTAS (Carta)
+--------------------------- */
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+ul li {
+  background-color: #f0e6dd;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* --------------------------
+   IMÁGENES
+--------------------------- */
+img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* --------------------------
+   FORMULARIO DE CONTACTO
+--------------------------- */
+form {
+  margin-top: 20px;
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+button {
+  background-color: #7b4b2a;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #4b2e1f;
+}
+
+/* --------------------------
+   MAPA
+--------------------------- */
+iframe {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+/* --------------------------
+   PIE DE PÁGINA
+--------------------------- */
+footer {
+  text-align: center;
+  background-color: #4b2e1f;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 0.9em;
+}
+/* --------------------------
+   CARTA CON IMÁGENES
+--------------------------- */
+ul li {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* espacio entre imagen y texto */
+  background-color: #f0e6dd;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+ul li img.carta-img {
+  width: 60px;   /* ancho más grande */
+  height: 60px;  /* alto más grande */
+  object-fit: cover; /* mantiene la proporción y no se deforma */
+  border-radius: 8px;
+}
+.cafes-container {
+  display: flex;            /* pone los elementos en fila horizontal */
+  justify-content: space-between; /* espacio entre ellos */
+  flex-wrap: wrap;          /* permite que bajen a la siguiente línea si la pantalla es pequeña */
+  gap: 20px;                /* espacio entre los cafés */
+}
+
+.cafe-item {
+  background-color: #f0e6dd;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  flex: 1 1 200px;          /* ancho flexible mínimo 200px */
+}
+
+.cafe-item img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
